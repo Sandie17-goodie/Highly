@@ -1,0 +1,377 @@
+body{
+	margin: 0px;
+}
+.clr{
+	clear: both;
+	}
+
+.rib{
+	height: 50px;
+	width: 100%;
+	background-color: deeppink;
+	padding-top: 10px;
+	padding-bottom: 20px;
+
+	}
+.ric{
+	
+	width: 80%;
+	margin-left:10%;
+
+}
+
+.ric ul li{
+	display: inline;
+	padding-left: 20px;
+
+
+}
+.ric ul li a{
+	text-decoration: none;
+	font-size: 50px;
+	color: whitesmoke;
+	font-style: italic;
+	font-weight: bold;
+}
+
+	.ric ul li a:hover{
+		color: green;
+	}
+
+
+.me{
+	width: 70%;
+	height: 760px;
+	float: left;
+	background-image: url(back.avif);
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+	background-attachment: fixed;
+
+}
+.main{
+	padding-top: 10px;
+	width: auto;
+	height: 753px;
+	background-color: rgba(1, 0, 0, 0.3);
+
+
+}
+.main p{
+	color: white;
+	text-decoration: revert-layer;
+	font-size: 30px;
+	margin-left: 25%;
+	margin-top: 5%;
+
+}
+.main h1{
+	color: white;
+	font-size: 60px;
+	margin-left: 25%;
+	margin-top: 10%;
+	font-style: normal;
+
+
+}
+.cona{
+
+    padding-top: 50px;
+	width: 30%;
+	background-color: deeppink;
+	float: right;
+	position: center;
+	padding-bottom: 2.30px;
+
+}
+.mo{
+	width: 120px;
+	border-radius: 100px ;
+	margin-left: 30%;
+	border: 2px solid lightgoldenrodyellow;
+
+}
+.nam{
+	width: 50%;
+	text-decoration: none;
+	font-size: 20px;
+	color: whitesmoke;
+	font-style: normal;
+	font-weight: bold;
+	margin-left: 25%;
+}
+.lis {
+	width: 50%;
+	margin-left: 25%;
+	border: 2px solid lightgoldenrodyellow;
+
+}
+.lis ul li{
+	text-decoration: none;
+	font-size: 20px;
+	color: whitesmoke;
+	font-style: italic;
+	
+
+}
+.contact{
+	margin-left: 25%;
+
+}
+.contact p{
+	text-decoration: none;
+	font-size: 20px;
+	color: whitesmoke;
+}
+.roc{
+	margin-left: 25%;
+}
+.roc ul li{
+	display: inline;
+	padding-left: 2px;
+	
+}
+.log{
+	width: 30px;
+	
+}
+.cv{
+	width: 30%;
+	margin-left: 35%;
+}
+.cv button{
+	padding-top: 5px;
+	color: deeppink;
+	background-color: whitesmoke;
+	text-align: center;
+	height: 30px;
+
+}
+.abou{
+	width: 80%;
+	background-color: rgba(0, 0, 0.3, 0.3);
+	padding-top: 5px;
+	padding-left: 20%;
+	background-image: url(ttt.webp);
+    height: 450px;
+    padding-bottom: 45px;
+    background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+	background-attachment: fixed;
+}
+.abou h3 a{
+    color: deeppink;
+    width: 100%;
+    font-size: 40px;
+    font-style: italic;
+}
+.abou h4{
+	color: black;
+	width: 80%; 
+	font-style: italic;
+	font-weight: bold;
+	font-size: 23px;
+
+	
+}
+.abou p{
+	color: 	darkblue;
+	width: 80%;
+	font-size: 25px;
+	font-style: italic;
+	font-weight: bold;
+}
+.two{
+	margin-left: 20%;
+	width: 80%;
+	height: 400px;
+}
+.tw{
+	width: 40%;
+	float: left;
+	margin-left: 20px;
+}
+.tw h3 a{
+    color: deeppink;
+    width: 40%;
+    font-size: 40px;
+    font-style: italic;
+}
+.tw h4{
+	color: black;
+	width: 80%; 
+	font-style: italic;	
+	font-weight: bold;
+	font-size: 23px;
+}
+.tw p{
+	color: rgba(80, 0, 80, 0.8);
+	width: 80%;
+	font-size: 25px;
+	font-style: italic;
+	font-weight: bold;
+}
+/*FOOTER*/
+footer{
+	height: 450px;
+	background-color: rgba(50, 0, 50, 0.8);
+}
+.whole{
+	width: 100%;
+}
+.fot{
+	width: 80%;
+	margin-left: 20%;
+}
+.rec{
+	width: 50%;
+}
+.rec ul li{
+	display: inline;
+	padding-left: 5px;
+	
+}
+.lag{
+	width: 30px;
+}
+
+.tru{
+	padding-top: 20px;
+	width: 	30%;
+	float: 	left;
+	margin-left: 20px;
+	padding-bottom: px;
+}
+span{
+
+	width: 80%;
+	color: 	deeppink;
+	font-weight: bold;
+	font-size: 	50px;
+	font-style: italic;
+}
+.tru p{
+	color: 	deeppink;
+	font-size: 	35px;
+	font-style: italic;
+}
+.tac a{
+	text-decoration: none;
+	font-size: 35px;
+	color: white;
+}
+.co button{
+	padding-top: 5px;
+	color: deeppink;
+	background-color: whitesmoke;
+	text-align: center;
+	height: 40px;
+
+}
+.tro{
+	width: 100%;
+	background-color: hotpink;
+	height: 100px;
+	
+}
+.tro p{
+	color: 	white;
+	font-size: 	30px;
+	text-align: center;
+	padding-top: 25px;
+}
+/*CONTACT*/
+.mifo{
+	width: 40%;
+	margin-left: 25%;
+	margin-top: 10%;
+	background-color: skyblue;
+	border-radius: 10px;
+	margin-bottom: 20px;
+}
+.form{
+	width: 100%;	
+	color: deeppink;
+	padding-left: 50px;
+
+}
+.ent input{
+    width: 80%;
+    height: 50px;
+    font-family: serif;
+    font-weight: normal;
+    background-color: white;
+    margin-top: 50px;   
+}
+/*ABOUT*/
+.big{
+	width: 100%;
+}
+.big h1{
+	text-align: center;
+}
+.twen{
+	width: 400px;
+	height: 400px;
+	margin-left: 20px;
+}
+.bi p{
+    font-family: normal;
+    font-weight: bold;
+    font-size: 20px;
+}
+.bi{
+	border: 2px solid black;
+	width: 40%;
+	float: left;
+	margin-left: 20px;
+	margin-top: 20px;
+}
+/*SKILLS*/
+.skills{
+	width: 100%;
+
+}
+.skill h1{
+	color:white;
+	font-size: 35px;
+	font-style: italic;
+	margin-left: 20%;
+
+}
+.eye{
+	width: 500px;
+	height: 300px;
+	margin-left: 20%;
+/*	float: left;*/
+}
+.skil{
+	margin-top: 20px;
+	width: 80%;
+	float: left;
+	margin-left: 15%;
+	border-radius: 5px ;
+	border: 2px solid white;
+}	
+.skil h3{
+	color: royalblue;
+	font-size: 30px;
+
+
+}
+.skil p{
+	text-align: center;
+	font-size: 20px;
+	font-style: italic;
+	font-weight: bold;
+	width: 50%;
+	margin-left: 40%;
+	background-color: lightskyblue;
+	border-radius: 10px;
+	
+
+}
+/*EDUX*/
+/*AWAINT*/
